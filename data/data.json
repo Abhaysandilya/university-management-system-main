@@ -1,0 +1,320 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "name": "Super Admin",
+      "email": "admin@university.com",
+      "password": "$2a$10$sBnQIYcUPY/MdX/2i7TWh.pQeDWcgubef2nmEV8YFJMXJB0AFnpOi"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Neha Sharma",
+      "email": "neha@gmail.com",
+      "password": "$2a$10$PC5iSPyRJyrDfmkUoO3UN.GTQzeTPOzWJgSivOC/EQr7ORLJJJmEG",
+      "department_id": "CS"
+    },
+    {
+      "id": 2,
+      "name": "Abhay Singh",
+      "email": "abhay@gmail.com",
+      "password": "$2a$10$OQDc1a.YzhGegNPoVC89kOTvNAxhC2.sApA9qfqBayzmI0epxOM6m",
+      "department_id": "CS"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Computer Science",
+      "description": "Computer Science and Engineering department"
+    },
+    {
+      "id": 2,
+      "name": "Electrical Engineering",
+      "description": "Electrical and Electronics Engineering department"
+    },
+    {
+      "id": 3,
+      "name": "Business Administration",
+      "description": "Management and business studies"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Data Structures",
+      "category": "Core",
+      "instructor": "Dr. Mehta",
+      "credits": 4,
+      "department_id": "CS"
+    },
+    {
+      "id": 2,
+      "name": "Database Systems",
+      "category": "Core",
+      "instructor": "Prof. Singh",
+      "credits": 3,
+      "department_id": "CS"
+    },
+    {
+      "id": 3,
+      "name": "Digital Circuits",
+      "category": "Core",
+      "instructor": "Dr. Roy",
+      "credits": 4,
+      "department_id": "EE"
+    }
+  ],
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. Mehta",
+      "email": "mehta@university.com",
+      "course_id": 1
+    },
+    {
+      "id": 2,
+      "name": "Prof. Singh",
+      "email": "singh@university.com",
+      "course_id": 2
+    },
+    {
+      "id": 3,
+      "name": "Dr. Roy",
+      "email": "roy@university.com",
+      "course_id": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "student_id": 2,
+      "course_id": 1
+    },
+    {
+      "id": 2,
+      "student_id": 2,
+      "course_id": 2
+    }
+  ],
+  "fees": [
+    {
+      "id": 1,
+      "student_id": 2,
+      "amount": 1500,
+      "status": "pending",
+      "due_date": "2026-05-15"
+    },
+    {
+      "id": 2,
+      "student_id": 1,
+      "amount": 1200,
+      "status": "paid",
+      "due_date": "2026-04-20"
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "student_id": 2,
+      "course_id": 1,
+      "marks": 88,
+      "grade": "A"
+    },
+    {
+      "id": 2,
+      "student_id": 2,
+      "course_id": 2,
+      "marks": 82,
+      "grade": "A-"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Campus Tech Fest",
+      "type": "Festival",
+      "date": "2026-06-10",
+      "location": "Auditorium",
+      "description": "A week-long technology festival with workshops, hackathons, and exhibitions.",
+      "capacity": 120
+    },
+    {
+      "id": 2,
+      "title": "AI Seminar",
+      "type": "Seminar",
+      "date": "2026-05-20",
+      "location": "Room 205",
+      "description": "A seminar on recent AI trends and industry applications.",
+      "capacity": 80
+    }
+  ],
+  "notices": [
+    {
+      "id": 1,
+      "title": "Summer Term Registration Open",
+      "category": "General",
+      "date": "2026-05-05",
+      "summary": "Students may register for summer term courses through the portal by May 12."
+    },
+    {
+      "id": 2,
+      "title": "Exam Schedule Released",
+      "category": "Exam",
+      "date": "2026-05-02",
+      "summary": "Final exam schedule for the spring semester is now available in the academic section."
+    }
+  ],
+  "complaints": [
+    {
+      "id": 1,
+      "student_id": 2,
+      "subject": "Hostel Wi-Fi issue",
+      "message": "The hostel Wi-Fi is unstable after 9 PM. Please help resolve this.",
+      "type": "General",
+      "status": "Pending",
+      "created_at": "2026-05-01T10:15:00.000Z",
+      "response": "Our team is checking the network. Please follow up tomorrow."
+    }
+  ],
+  "event_registrations": [
+    {
+      "id": 1,
+      "student_id": 2,
+      "event_id": 1,
+      "registered_at": "2026-05-01T11:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "student_id": 2,
+      "event_id": 2,
+      "registered_at": "2026-05-01T14:08:38.154Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "student_id": 2,
+      "course_id": 1,
+      "date": "2026-05-01",
+      "status": "Present"
+    },
+    {
+      "id": 2,
+      "student_id": 2,
+      "course_id": 2,
+      "date": "2026-05-01",
+      "status": "Absent"
+    },
+    {
+      "id": 3,
+      "student_id": 2,
+      "course_id": 1,
+      "date": "2026-05-02",
+      "status": "Present"
+    }
+  ],
+  "timetables": [
+    {
+      "id": 1,
+      "course_id": 1,
+      "department_id": "CS",
+      "day": "Monday",
+      "time": "09:00",
+      "room": "201",
+      "instructor": "Dr. Mehta"
+    },
+    {
+      "id": 2,
+      "course_id": 2,
+      "department_id": "CS",
+      "day": "Wednesday",
+      "time": "11:00",
+      "room": "202",
+      "instructor": "Prof. Singh"
+    }
+  ],
+  "login_history": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "role": "student",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-04-30T09:22:20.160Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "role": "student",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-04-30T09:35:02.669Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "role": "admin",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T12:39:57.769Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "role": "admin",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T12:40:45.453Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "role": "admin",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T12:54:17.491Z"
+    },
+    {
+      "id": 6,
+      "user_id": 2,
+      "role": "student",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T12:55:31.126Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "role": "admin",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T13:07:53.856Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "role": "admin",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T14:05:47.871Z"
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "role": "admin",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T14:07:07.149Z"
+    },
+    {
+      "id": 10,
+      "user_id": 2,
+      "role": "student",
+      "event_type": "login",
+      "ip_address": "::1",
+      "created_at": "2026-05-01T14:08:21.309Z"
+    }
+  ]
+}
